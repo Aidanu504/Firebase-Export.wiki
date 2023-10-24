@@ -60,3 +60,15 @@ Once you have copied this URl return to http://localhost:3000/ and paste it into
 ## Step 14
 After this has been pasted you will need to copy the path of your Firebase Admin SDK. To do this you must locate the location where it is stored. It will show up under the downloads tab in file explorer if you are using Windows. Once you've located the JSON file, right-click it and choose "copy as path" from the menu that appears. If you are on mac you can follow this tutorial to copy file path https://setapp.com/how-to/how-to-find-the-path-of-a-file-in-mac#:~:text=While%20holding%20down%20the%20Control,file%20path%20name%5D%20as%20Pathname.
 ![Screenshot (1)](https://github.com/JThoe26/hidden_village_v0.4/assets/112585010/3f7e07bf-d867-47b9-b702-dae60ebec105)
+
+## Step 15
+Once you have copied this path return to http://localhost:3000/ and paste it into the "Path to Firebase Admin SDK" box as seen below. 
+![export6](https://github.com/Aidanu504/Firebase-Export/assets/112585010/ff5d53ea-ef10-4008-a38f-f73a765a87f7)
+
+## Step 16
+Once these are both select the "Export Data" button. 
+![export7](https://github.com/Aidanu504/Firebase-Export/assets/112585010/eb4b89db-e9d2-48dd-b5ec-89b4318689ac)
+
+## Step 17
+If data has been exported correctly the message highlighted below will appear on screen. 
+![export 8](https://github.com/Aidanu504/Firebase-Export/assets/112585010/b58e6da5-40c2-4013-b778-cd26a480b285)
