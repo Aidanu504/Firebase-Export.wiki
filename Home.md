@@ -5,6 +5,7 @@ This application is a Node.js based server that facilitates the extraction and e
 ### Step-by-Step guide
 - [Running the application](https://github.com/Aidanu504/Firebase-Export/wiki/Running-the-application)
 ### Application flowchart
+Below is a flowchart of this application. The time complexity is O(n) where n is the size of the data.
 ```
 [Start]
  |
